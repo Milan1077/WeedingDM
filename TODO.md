@@ -1,0 +1,1 @@
+- [ ] Add target="_blank" and rel="noopener noreferrer" to the wedding location link in src/App.jsx
